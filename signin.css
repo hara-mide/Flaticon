@@ -1,0 +1,151 @@
+/* Css Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.imgsection{
+    background-color: black;
+    width: 70%;
+    height: 100vh;
+}
+.imgsection img{
+    width: 100%;
+    height: 100vh;
+    opacity: 0.7;
+    object-fit: cover;
+}
+.signupsection {
+    text-align: center;
+    padding-top: 100px;
+    height: 100vh;
+    width: 30%;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin: 20px 0;
+}
+.logo h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #020d29;
+}
+.logo img {
+    width: 40px;
+}
+.container {
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 80%;
+    margin: auto;
+    /* text-align: center; */
+}
+.buttons{
+    margin-bottom: 35px;
+}
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    background: #fff;
+    width: 100%;
+}
+.container h2 {
+    text-align: center;
+    font-size: 25px;
+    margin: 30px;
+    /* padding: 10px; */
+    color: #575555;
+}
+.btn img{
+    align-self: center;
+    width: 20px;
+}
+.btn:hover {
+    background: #f5f5f5;
+}
+.checkbox {
+    display: flex;
+    font-size: 15px;
+    color: #555;
+    margin: auto;
+    /* padding: 0 10px; */
+    text-align: left;
+}
+.checkbox input {
+    margin-right: 10px;
+}
+#news {
+    width: 25px;
+    height: 25px;
+}
+.terms {
+    width: 80%;
+    margin: auto;
+    /* text-align: center; */
+    font-size: 15px;
+    color: #888;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+.terms a {
+    color: #686767;
+    text-decoration: none;
+    font-weight: bold;
+}
+.footer-links {
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.footer-links a {
+    color: #0d4f44;
+    text-decoration: none;
+    font-weight: bold;
+}
+@media screen and (max-width: 1000px) {
+    .imgsection {
+        display: none;
+    }
+    .signupsection {
+        margin: auto;
+        width: 50%;
+        height: 100vh;
+    }
+}
+
+@media screen and (max-width: 780px) {
+    .imgsection {
+        display: none;
+    }
+    .signupsection {
+        padding-top: 40px;
+        margin: auto;
+        width: 100%;
+        height: 100vh;
+    }
+    .logo {
+        margin: 0;
+    }
+    .container {
+        /* padding: 10px; */
+        border-radius: 8px;
+        max-width: 100%;
+        margin: auto 20px;
+    }
+}
